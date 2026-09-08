@@ -64,3 +64,7 @@ https://www.farpost.ru/oauth2/code?response_type=code&client_id={client_id}&scop
 - `access_token` — токен доступа
 - `token_type` — "Bearer"
 - `expires_in` — время жизни токена доступа в секундах
+
+## Метод получения информации об авторизованном пользователе
+
+Для получения информации о текущем пользователе используйте метод `GET https://www.farpost.ru/secure-api/users/me`. Для его работы требуется авторизоваться со scope `fauth.public_profile`.
